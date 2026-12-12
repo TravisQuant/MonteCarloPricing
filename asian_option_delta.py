@@ -1,6 +1,4 @@
-# User-supplied assignment code; created with assistance from an AI tool.
-# Original author stated that they reviewed, tested and understood the code.
-# Organized into an importable script with a main guard.
+
 
 import numpy as np
 
